@@ -1,0 +1,54 @@
+# ─── Base ────────────────────────────────────────────────────────────────────
+BasedOnStyle: LLVM                            # Start from LLVM, override below
+ColumnLimit: 84                              # Max line length before wrapping
+
+# ─── Indentation ─────────────────────────────────────────────────────────────
+IndentWidth: 4                                # Spaces per indent level
+ContinuationIndentWidth: 4                    # Indent for wrapped lines (not used with BlockIndent, but good fallback)
+TabWidth: 4                                   # Tab display width (for editors)
+UseTab: Never                                 # Always emit spaces, never tabs
+
+# ─── Braces ──────────────────────────────────────────────────────────────────
+BreakBeforeBraces: Attach                      # K&R style: brace on same line except for functions
+
+# ─── Function Parameters & Arguments ─────────────────────────────────────────
+AlignAfterOpenBracket: BlockIndent            # One param/arg per line, closing ) on its own line (Biome-like)
+BinPackParameters: false                      # Never pack multiple params on one line when wrapping
+BinPackArguments: false                       # Same rule for call-site arguments
+AllowAllParametersOfDeclarationOnNextLine: false  # Disable fallback that puts all params on line 2
+AllowAllArgumentsOnNextLine: false            # Same for arguments at call sites
+
+# ─── Short Constructs ─────────────────────────────────────────────────────────
+AllowShortFunctionsOnASingleLine: Empty        # Always expand function bodies to multiple lines
+AllowShortIfStatementsOnASingleLine: Never    # Always expand if bodies (Biome never collapses these)
+AllowShortLoopsOnASingleLine: false           # Always expand loop bodies
+
+# ─── Spaces ──────────────────────────────────────────────────────────────────
+SpaceBeforeParens: ControlStatements          # Space in `if (`, `for (`, but not `func(`
+SpaceBeforeRangeBasedForLoopColon: true       # Space in `for (auto x : xs)`
+SpaceInEmptyParentheses: false                # No space in empty `()`
+SpacesInAngles: Never                         # No spaces inside `<T>` template brackets
+SpacesInSquareBrackets: false                 # No spaces inside `arr[i]`
+
+# ─── Alignment ────────────────────────────────────────────────────────────────
+AlignConsecutiveAssignments: None             # Don't align `=` across lines (Biome doesn't either)
+AlignConsecutiveDeclarations: None            # Don't align variable types across lines
+AlignTrailingComments:
+  Kind: Always                                # Align inline comments in the same block
+  OverEmptyLines: 1                           # Allow alignment across 1 empty line
+
+# ─── Empty Lines ─────────────────────────────────────────────────────────────
+KeepEmptyLinesAtTheStartOfBlocks: false       # Remove blank lines at the top of { blocks }
+MaxEmptyLinesToKeep: 1                        # Collapse multiple blank lines into one
+
+# ─── Includes ────────────────────────────────────────────────────────────────
+SortIncludes: CaseSensitive                   # Sort #includes alphabetically, case-sensitive
+IncludeBlocks: Regroup                        # Merge and regroup include blocks by category
+
+# ─── Pointers ────────────────────────────────────────────────────────────────
+PointerAlignment: Left
+
+# ─── Inline Initializers ─────────────────────────────────────────────────────
+BreakConstructorInitializers: BeforeComma
+PackConstructorInitializers: Never
+ConstructorInitializerIndentWidth: 4
