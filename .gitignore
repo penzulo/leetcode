@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# CMake build output
+build/
+compile_commands.json
+
+# LSP tooling
+.clangd
+
+# Editor & OS
+.antigravitycli/
+*.swp
+*.swo
+*~
+.DS_Store
