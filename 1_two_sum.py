@@ -1,4 +1,7 @@
-# Problem URL: https://leetcode.com/problems/two-sum/
+"""
+Problem URL: https://leetcode.com/problems/two-sum/
+"""
+
 import unittest
 from typing import Self
 
@@ -6,7 +9,8 @@ from typing import Self
 class Solution:
     @staticmethod
     def twoSum(nums: list[int], target: int) -> list[int]:
-        """Return indices of two numbers that add up to target.
+        """
+        Return indices of two numbers that add up to target.
 
         Uses a hash map to store seen values for O(1) lookups. For each
         element, check if its complement (target - num) has been seen.

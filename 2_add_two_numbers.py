@@ -1,4 +1,7 @@
-# Problem URL: https://leetcode.com/problems/add-two-numbers/
+"""
+Problem URL: https://leetcode.com/problems/add-two-numbers/
+"""
+
 import unittest
 from typing import Self
 
@@ -12,7 +15,8 @@ class ListNode:
 class Solution:
     @staticmethod
     def addTwoNumbers(l1: ListNode | None, l2: ListNode | None) -> ListNode | None:
-        """Add two numbers represented as reversed linked lists.
+        """
+        Add two numbers represented as reversed linked lists.
 
         Each linked list stores digits in reverse order (least significant
         first). Iterate both lists simultaneously, summing digits + carry,
