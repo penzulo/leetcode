@@ -28,8 +28,14 @@ time/space complexity and tested with built-in `unittest`.
 
 Run a solution:
 
-```sh
-python 1_two_sum.py
+```nu
+uv run 1_two_sum.py
+```
+
+Run all tests:
+
+```nu
+for $file in (glob *.py) { uv run $file }
 ```
 
 ## C++ Data Structures

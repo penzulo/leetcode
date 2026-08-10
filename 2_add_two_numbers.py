@@ -29,7 +29,7 @@ class Solution:
         result = ListNode()
         current = result
 
-        while l1 is not None or l2 is not None or carry != 0:
+        while any([l1 is not None, l2 is not None, carry != 0]):
             a = l1.val if l1 else 0
             b = l2.val if l2 else 0
 
