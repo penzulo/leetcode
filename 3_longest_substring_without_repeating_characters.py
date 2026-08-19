@@ -5,8 +5,8 @@ Visualisation: https://jr46mg.csb.app/
 """
 
 import unittest
-from typing import Self
 from collections import Counter
+from typing import Self
 
 
 class Solution:
